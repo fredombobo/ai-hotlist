@@ -1,0 +1,39 @@
+🔥 **AI 热点日报** · 12/05
+<font color="comment">值得一读 5 | 论文速览 1</font>
+
+**📰 值得一读** · 媒体解读与观点
+
+1. **季度收入停滞，两款新模型计费出问题，广告收入或好转。**
+   <font color="comment">OpenAI’s annualized revenue reportedly hovers at $50B</font>
+   <font color="comment">TechCrunch AI · 12-05 08:14</font>
+   [阅读原文](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+
+2. **外部评估者入驻实验室的试点刚启动就遭抱怨，透明度受质疑。**
+   <font color="comment">OpenAI is restricting its independent evaluators, Apollo…</font>
+   <font color="comment">TechCrunch AI · 12-05 05:02</font>
+   [阅读原文](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+
+3. **AI 独立复现了 NSA 十年前已知的椭圆曲线攻击，暴露训练数据隐患。**
+   <font color="comment">Did AI rediscover a cryptographic attack NSA had known since…</font>
+   <font color="comment">Hacker News AI · 12-05 00:00</font>
+   [阅读原文](https://an.dywa.ng/ecc.html)
+
+4. **20 分钟告警延迟 10 小时才发，用户被 7.6 万美元账单追债。**
+   <font color="comment">Google sent me to collections: GCP's 20-min AI alert fired…</font>
+   <font color="comment">Hacker News AI · 12-04 21:35</font>
+   [阅读原文](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
+
+5. **AI 智能体扩张的真正瓶颈不是算法，而是算力采购与付费。**
+   <font color="comment">The biggest obstacle to runaway AI is paying for compute</font>
+   <font color="comment">TechCrunch AI · 12-04 21:00</font>
+   [阅读原文](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
+
+**📄 论文速览** · 有工程价值的论文
+
+1. **用掩码一次预测多个语音 token，训练更快且推理延迟更低。**
+   <font color="comment">Fast Training, Faster Inference: Mask-Driven Multi-Token…</font>
+   <font color="comment">eess.AS/cs.AI · 12-04 02:12</font>
+   [阅读原文](https://arxiv.org/abs/2612.06192v1)
+
+---
+<font color="comment">完整页面 [点击查看](https://fredombobo.github.io/ai-hotlist/)</font>

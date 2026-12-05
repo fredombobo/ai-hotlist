@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-12-05T12:35:31.532990+08:00",
+  "total": 10,
+  "items": [
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "brief": "季度收入停滞，两款新模型计费出问题，广告收入或好转。",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Julie Bort",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "brief": "外部评估者入驻实验室的试点刚启动就遭抱怨，透明度受质疑。",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Tim Fernholz",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "brief": "AI 独立复现了 NSA 十年前已知的椭圆曲线攻击，暴露训练数据隐患。",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 818 # Comments: 577",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "cbeuw",
+      "published_at": "2026-12-04T16:00:11+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "brief": "20 分钟告警延迟 10 小时才发，用户被 7.6 万美元账单追债。",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 583 # Comments: 324",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "sheep1165",
+      "published_at": "2026-12-04T13:35:38+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "brief": "AI 智能体扩张的真正瓶颈不是算法，而是算力采购与付费。",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Aditya Mehta",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "Ask HN: What non-AI products are you working on?",
+      "brief": "",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 70 # Comments: 91",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "simonkk",
+      "published_at": "2026-12-04T12:52:27+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+      "brief": "用掩码一次预测多个语音 token，训练更快且推理延迟更低。",
+      "url": "https://arxiv.org/abs/2612.06192v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence.",
+      "score": 68.0,
+      "raw_score": 4.0,
+      "author": "Haoning Xu, Zhaoqing Li, Shuang Liu",
+      "published_at": "2026-12-03T18:12:36+00:00",
+      "tags": [
+        "eess.AS",
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "eess.AS",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.06137v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy.",
+      "score": 68.0,
+      "raw_score": 4.0,
+      "author": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang",
+      "published_at": "2026-12-03T17:38:23+00:00",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.06134v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks…",
+      "score": 68.0,
+      "raw_score": 4.0,
+      "author": "Jingyang Lu, Jingwei Zhang, Jialin Yu",
+      "published_at": "2026-12-03T17:36:07+00:00",
+      "tags": [
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "SensiDiff: Distilling Structured Text Comparison into Encoder Models",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.05725v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Recent LLMs can compare and annotate different language versions of a text with high accuracy -- our evaluation shows that they can predict a diff-like data structure that visualizes differences between cross-lingual text versions.",
+      "score": 68.0,
+      "raw_score": 4.0,
+      "author": "Jannis Vamvas, Michelle Wastl, Rico Sennrich",
+      "published_at": "2026-12-03T14:00:10+00:00",
+      "tags": [
+        "cs.CL"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    }
+  ]
+}
