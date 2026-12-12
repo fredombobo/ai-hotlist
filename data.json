@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-12-12T20:23:41.943508+08:00",
+  "total": 10,
+  "items": [
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "brief": "装个插件就能用 GraphQL 查 SQLite 数据，还能让 Agent 帮忙拼查询",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "brief": "OpenAI 称其 Terminal-Bench 得分超 Gemini 和 Claude，单任务成本仅后者十分之一",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-11T22:30:41+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "brief": "装上后 Datasette Agent 能自动编写并测试 GraphQL 查询",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-11T21:16:05+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "brief": "外籍身份、吸毒史等背景审查难题，卡住硅谷顶尖 AI 研究员入职政府项目",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Rebecca Bellan",
+      "published_at": "2026-12-11T16:05:06+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "brief": "Trail of Bits 发现严重漏洞但维护者拒绝修复，处理不可信 JSON 的用户需立即应对",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-11T08:30:19+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "brief": "",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Ivan Mehta",
+      "published_at": "2026-12-11T07:41:20+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "brief": "现有多模态检索系统推理太浅，新基准专门考多图场景下的深度搜索能力",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.",
+      "score": 85.0,
+      "raw_score": 5.0,
+      "author": "Kartik Narayan, Tian Cao, Zhen Yang",
+      "published_at": "2026-12-10T18:59:59+00:00",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.IR"
+        ]
+      }
+    },
+    {
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.17228v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows.",
+      "score": 0.0,
+      "raw_score": 4.0,
+      "author": "Yueli He, Haotai Weng, Aavyan Kapoor",
+      "published_at": "2026-12-10T18:12:47+00:00",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.MA",
+          "cs.SE"
+        ]
+      }
+    },
+    {
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.17171v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well.",
+      "score": 0.0,
+      "raw_score": 4.0,
+      "author": "Yang Meng, Jiachun Li, Qizheng Zhang",
+      "published_at": "2026-12-10T17:37:56+00:00",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "extra": {
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.17119v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge.",
+      "score": 0.0,
+      "raw_score": 4.0,
+      "author": "Jiaojiao Han, Zhenjie Wan, Xiujin Liu",
+      "published_at": "2026-12-10T17:08:50+00:00",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+🔥 **AI 热点日报** · 12/12
+<font color="comment">值得一读 5 | 论文速览 1</font>
+
+**📰 值得一读** · 媒体解读与观点
+
+1. **装个插件就能用 GraphQL 查 SQLite 数据，还能让 Agent 帮忙拼查询**
+   <font color="comment">Adding GraphQL support to Datasette, and assembling queries…</font>
+   <font color="comment">Simon Willison · 12-12 07:52</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)
+
+2. **OpenAI 称其 Terminal-Bench 得分超 Gemini 和 Claude，单任务成本仅后者十分之一**
+   <font color="comment">GPT-6.3 Astra</font>
+   <font color="comment">Simon Willison · 12-12 06:30</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)
+
+3. **装上后 Datasette Agent 能自动编写并测试 GraphQL 查询**
+   <font color="comment">datasette-graphql 3.2a0</font>
+   <font color="comment">Simon Willison · 12-12 05:16</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/11/datasette-graphql/)
+
+4. **外籍身份、吸毒史等背景审查难题，卡住硅谷顶尖 AI 研究员入职政府项目**
+   <font color="comment">Sex, drugs, and security clearances: The trouble with…</font>
+   <font color="comment">TechCrunch AI · 12-12 00:05</font>
+   [阅读原文](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+
+5. **Trail of Bits 发现严重漏洞但维护者拒绝修复，处理不可信 JSON 的用户需立即应对**
+   <font color="comment">Unpatched critical vulnerabilities in orjson</font>
+   <font color="comment">Simon Willison · 12-11 16:30</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)
+
+**📄 论文速览** · 有工程价值的论文
+
+1. **现有多模态检索系统推理太浅，新基准专门考多图场景下的深度搜索能力**
+   <font color="comment">MI-MMSearch: Multi-Image Vision Centric Benchmark for…</font>
+   <font color="comment">cs.CV/cs.AI · 12-11 02:59</font>
+   [阅读原文](https://arxiv.org/abs/2612.17347v1)
+
+---
+<font color="comment">完整页面 [点击查看](https://fredombobo.github.io/ai-hotlist/)</font>
