@@ -1,0 +1,39 @@
+🔥 **AI 热点日报** · 12/19
+<font color="comment">值得一读 5 | 论文速览 1</font>
+
+**📰 值得一读** · 媒体解读与观点
+
+1. **a16z 的 AI 投资人认为，AI 风险清单里网络安全排不上号**
+   <font color="comment">a16z star Martin Casado on why we shouldn’t fear an AI…</font>
+   <font color="comment">TechCrunch AI · 12-19 07:43</font>
+   [阅读原文](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+
+2. **EFF 还推出免费扩展，可一键清除 Google 和 Bing 的 AI 摘要**
+   <font color="comment">EFF calls on Google to let everyone turn off AI in Search…</font>
+   <font color="comment">TechCrunch AI · 12-19 06:19</font>
+   [阅读原文](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+
+3. **Anthropic 一边呼吁放慢研发，华尔街却押注其营收将达万亿美元**
+   <font color="comment">Anthropic wants to pace AI development. Wall Street is…</font>
+   <font color="comment">TechCrunch AI · 12-19 04:48</font>
+   [阅读原文](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
+4. **Neel Nanda 在 X 上公开离职原因，引发 200 多条讨论**
+   <font color="comment">I resigned from Google today. I ran the AI interpretability…</font>
+   <font color="comment">Hacker News AI · 12-19 04:30</font>
+   [阅读原文](https://twitter.com/NeelNanda5/status/2134011578966216936)
+
+5. **消费者测试暴露问题后，亚马逊和沃尔玛下架了 AI 聊天玩具**
+   <font color="comment">Major US retailers pull AI chatbot toys after troubling…</font>
+   <font color="comment">Hacker News AI · 12-19 02:16</font>
+   [阅读原文](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+
+**📄 论文速览** · 有工程价值的论文
+
+1. **多轮会话和工具调用让推理的内存占用发生变化，存储成为关键**
+   <font color="comment">Building Agentic Inference Platforms: The Case for Storage</font>
+   <font color="comment">cs.DC/cs.AI · 12-18 01:06</font>
+   [阅读原文](https://arxiv.org/abs/2612.29155v1)
+
+---
+<font color="comment">完整页面 [点击查看](https://fredombobo.github.io/ai-hotlist/)</font>
