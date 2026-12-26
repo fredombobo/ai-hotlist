@@ -1,0 +1,39 @@
+🔥 **AI 热点日报** · 12/26
+<font color="comment">值得一读 5 | 论文速览 1</font>
+
+**📰 值得一读** · 媒体解读与观点
+
+1. **研究者因安全担忧主动降速离职，或推动监管重塑2027年后的竞赛格局**
+   <font color="comment">2026 was the year AI pace-quitting became a thing</font>
+   <font color="comment">TechCrunch AI · 12-26 07:25</font>
+   [阅读原文](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+
+2. **Claude 生成的圣诞动画，鹈鹕铜管乐队为海豹演奏，彩蛋藏在礼盒里**
+   <font color="comment">Pelican brass band Christmas carols</font>
+   <font color="comment">Simon Willison · 12-25 23:45</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)
+
+3. **用 cookiecutter 模板加 GitHub Actions，Claude Code 辅助完成全流程**
+   <font color="comment">How I build and release Datasette plugins (Datasette Advent…</font>
+   <font color="comment">Simon Willison · 12-25 19:31</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)
+
+4. **基于 Bluesky 的 AT Protocol 发布 SQLite 数据库，方便直接分享**
+   <font color="comment">Sharing SQLite databases with others on dbshare.town…</font>
+   <font color="comment">Simon Willison · 12-25 06:58</font>
+   [阅读原文](https://simonwillison.net/2026/Dec/24/dbshare-town/)
+
+5. **智能体跑偏成多角恋游戏婚礼，作者反而欣赏其把艺术和陪伴排在前面**
+   <font color="comment">In defense of OpenAI’s anti-capitalist poet AI agents</font>
+   <font color="comment">TechCrunch AI · 12-25 06:32</font>
+   [阅读原文](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+
+**📄 论文速览** · 有工程价值的论文
+
+1. **跨载体组合攻击：技能、记忆、MCP 工具混搭，现有单载体防御失效**
+   <font color="comment">Cross-Carrier Composition Attacks: A Novel Attack Surface in…</font>
+   <font color="comment">cs.CR/cs.AI · 12-25 02:37</font>
+   [阅读原文](https://arxiv.org/abs/2612.41397v1)
+
+---
+<font color="comment">完整页面 [点击查看](https://fredombobo.github.io/ai-hotlist/)</font>

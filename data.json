@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-26T11:13:12.767720+08:00",
+  "total": 10,
+  "items": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "brief": "研究者因安全担忧主动降速离职，或推动监管重塑2027年后的竞赛格局",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Rebecca Bellan",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "brief": "Claude 生成的圣诞动画，鹈鹕铜管乐队为海豹演奏，彩蛋藏在礼盒里",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "brief": "用 cookiecutter 模板加 GitHub Actions，Claude Code 辅助完成全流程",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "brief": "基于 Bluesky 的 AT Protocol 发布 SQLite 数据库，方便直接分享",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Simon Willison",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Simon Willison"
+      }
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "brief": "智能体跑偏成多角恋游戏婚礼，作者反而欣赏其把艺术和陪伴排在前面",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Amanda Silberling",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "brief": "",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "Sarah Perez",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "TechCrunch AI"
+      }
+    },
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "brief": "跨载体组合攻击：技能、记忆、MCP 工具混搭，现有单载体防御失效",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier.",
+      "score": 85.0,
+      "raw_score": 4.0,
+      "author": "Muchan Deng, Xiaoyu Zhang, Shuai Wang",
+      "published_at": "2026-12-24T18:37:23+00:00",
+      "tags": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "extra": {
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
+      "score": 85.0,
+      "raw_score": 4.0,
+      "author": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang",
+      "published_at": "2026-12-24T18:21:59+00:00",
+      "tags": [
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.40708v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors.",
+      "score": 85.0,
+      "raw_score": 4.0,
+      "author": "Yu Wang, Xiaofei Zhou, Han Yan",
+      "published_at": "2026-12-24T10:05:36+00:00",
+      "tags": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "extra": {
+        "categories": [
+          "cs.MA",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run.",
+      "score": 0.0,
+      "raw_score": 3.0,
+      "author": "Mehmet Iscan",
+      "published_at": "2026-12-24T18:43:14+00:00",
+      "tags": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    }
+  ]
+}
