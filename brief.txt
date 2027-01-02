@@ -1,0 +1,39 @@
+🔥 **AI 热点日报** · 01/02
+<font color="comment">值得一读 5 | 论文速览 1</font>
+
+**📰 值得一读** · 媒体解读与观点
+
+1. **纯 C 手写语音检测，18 KiB 不依赖模型，适合嵌入式离线场景。**
+   <font color="comment">Detecting speech without AI in just 18 KiB of C</font>
+   <font color="comment">Hacker News AI · 01-02 04:54</font>
+   [阅读原文](https://arxiv.org/abs/2612.49265)
+
+2. **Paradox 官方回应玩家对游戏内 AI 生成内容的质疑与政策。**
+   <font color="comment">Crusader Kings III and AI Use</font>
+   <font color="comment">Hacker News AI · 01-02 00:24</font>
+   [阅读原文](https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/)
+
+3. **作者吐槽 AI 生成项目刷屏，真实作品难获曝光，社区信任受损。**
+   <font color="comment">The frustrations of Show HN in the AI age</font>
+   <font color="comment">Hacker News AI · 01-01 23:42</font>
+   [阅读原文](https://timjansen.id/p/feed/post/21)
+
+4. **MIT 评论文章指出硅谷对 AI 的狂热带有宗教式末世叙事色彩。**
+   <font color="comment">Silicon Valley's obsession with AI looks a lot like religion…</font>
+   <font color="comment">Hacker News AI · 01-01 23:04</font>
+   [阅读原文](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/)
+
+5. **开发者讨论如何避免被单一 AI 编程代理绑定，保持可迁移性。**
+   <font color="comment">Ask HN: What tools are you using to avoid AI lock in?</font>
+   <font color="comment">Hacker News AI · 01-01 22:12</font>
+   [阅读原文](https://news.ycombinator.com/item?id=51147014)
+
+**📄 论文速览** · 有工程价值的论文
+
+1. **开源工具让 AI 代理自动搜索压缩算法，应对存储与传输瓶颈。**
+   <font color="comment">Peacodec: Automatic Compressor Discovery with AI</font>
+   <font color="comment">cs.AI · 01-01 02:08</font>
+   [阅读原文](https://arxiv.org/abs/2612.51042v1)
+
+---
+<font color="comment">完整页面 [点击查看](https://fredombobo.github.io/ai-hotlist/)</font>

@@ -1,0 +1,186 @@
+{
+  "generated_at": "2027-01-02T11:35:34.893976+08:00",
+  "total": 10,
+  "items": [
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "brief": "纯 C 手写语音检测，18 KiB 不依赖模型，适合嵌入式离线场景。",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 162 # Comments: 31",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "freelaptops",
+      "published_at": "2027-01-01T20:54:03+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "brief": "Paradox 官方回应玩家对游戏内 AI 生成内容的质疑与政策。",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 104 # Comments: 145",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "atom058",
+      "published_at": "2027-01-01T16:24:32+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "brief": "作者吐槽 AI 生成项目刷屏，真实作品难获曝光，社区信任受损。",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 314 # Comments: 195",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "tjansen",
+      "published_at": "2027-01-01T15:42:20+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "brief": "MIT 评论文章指出硅谷对 AI 的狂热带有宗教式末世叙事色彩。",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 436 # Comments: 390",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "kordlessagain",
+      "published_at": "2027-01-01T15:04:49+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "brief": "开发者讨论如何避免被单一 AI 编程代理绑定，保持可迁移性。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward.",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "newswangerd",
+      "published_at": "2027-01-01T14:12:19+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "brief": "",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "media_rss",
+      "source_label": "媒体",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 435 # Comments: 924",
+      "score": 92.0,
+      "raw_score": 50.0,
+      "author": "DGAP",
+      "published_at": "2027-01-01T13:04:49+00:00",
+      "tags": [],
+      "extra": {
+        "source_name": "Hacker News AI"
+      }
+    },
+    {
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "brief": "开源工具让 AI 代理自动搜索压缩算法，应对存储与传输瓶颈。",
+      "url": "https://arxiv.org/abs/2612.51042v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors.",
+      "score": 85.0,
+      "raw_score": 5.0,
+      "author": "Dongyin Hu, Mingmin Zhao",
+      "published_at": "2026-12-31T18:08:57+00:00",
+      "tags": [
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.50914v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "An agent can make access to sensitive records necessary by taking an authorized action in the wrong order. Penalizing the eventual read can then discourage the very action needed to finish the task.",
+      "score": 0.0,
+      "raw_score": 4.0,
+      "author": "Jun Zhang",
+      "published_at": "2026-12-31T17:07:14+00:00",
+      "tags": [
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.50913v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval.",
+      "score": 0.0,
+      "raw_score": 4.0,
+      "author": "Gaole He, Yifan Zhang, Tianle Ren",
+      "published_at": "2026-12-31T17:06:29+00:00",
+      "tags": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "extra": {
+        "categories": [
+          "cs.HC",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "title": "Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes",
+      "brief": "",
+      "url": "https://arxiv.org/abs/2612.50801v1",
+      "source": "arxiv",
+      "source_label": "论文",
+      "summary": "Language models that estimate clinical risk can name outcomes that evidence does not support. We evaluated graph-in-the-loop, in which knowledge-graph edges compatible with a patient's record define the candidate answers, an empty set triggers abstention, and code attaches the citations of the…",
+      "score": 0.0,
+      "raw_score": 4.0,
+      "author": "Pedram Fard, Jiazi Tian, Cameron Cagan",
+      "published_at": "2026-12-31T16:18:04+00:00",
+      "tags": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "extra": {
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    }
+  ]
+}
